@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+# Online-Blog-website
 # Minimal MERN Blog
 
 A beginner-friendly blog app built with MongoDB, Express, React, Node.js, JWT authentication, and plain CSS.
@@ -36,5 +36,5 @@ Frontend: `http://localhost:5173`
 
 Backend: `http://localhost:5000`
 =======
-# Online-Blog-website
->>>>>>> 414274ffe0872ea481301f1b9aa222e1921a0638
+
+
